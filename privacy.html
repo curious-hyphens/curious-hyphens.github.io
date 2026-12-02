@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · My Finances</title>
+  <meta name="description" content="How My Finances, a private household finance app, collects, uses and protects financial data.">
+  <style>
+:root {
+  --bg: #fbfaf8;
+  --text: #1f2328;
+  --muted: #5b636e;
+  --line: #e4e1dc;
+  --accent: #1d5fa8;
+  --fill-bg: #fff3c4;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171a;
+    --text: #e8e6e3;
+    --muted: #a3a9b1;
+    --line: #2d3136;
+    --accent: #7fb2ec;
+    --fill-bg: #4a3f12;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 3rem 1rem 4rem;
+}
+
+h1 { font-size: 2.2rem; line-height: 1.2; margin: 0.2rem 0 1rem; }
+h2 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+
+section {
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+ul { padding-left: 1.2rem; margin: 0; }
+li { margin-bottom: 0.5rem; }
+p { margin: 0 0 0.75rem; }
+
+a { color: var(--accent); }
+
+.eyebrow {
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.lead { font-size: 1.1rem; }
+.muted { color: var(--muted); }
+
+/* Placeholders to replace before publishing. */
+.fill { background: var(--fill-bg); padding: 0 0.2em; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">← My Finances</a></p>
+    <header>
+      <h1>Privacy policy</h1>
+      <p class="muted">Effective 2026-12-02</p>
+    </header>
+
+    <section>
+      <h2>Who this covers</h2>
+      <p>My Finances is a private personal-finance app run by an individual,
+        Anoop Gulati, for the members of their own household. It is not
+        offered to the public. This policy describes how the app handles the financial data of the
+        people who use it.</p>
+    </section>
+
+    <section>
+      <h2>What data is collected</h2>
+      <ul>
+        <li><strong>From connected accounts, through Plaid:</strong> account names, types and the last
+          four digits of account numbers; balances; transactions (date, amount, merchant and
+          description); and, for investment accounts, holdings, securities and investment
+          transactions. Access is read-only.</li>
+        <li><strong>Entered by the user:</strong> files the user imports (for example bank statements
+          as CSV), categories, notes, budgets, goals and planning assumptions.</li>
+        <li><strong>Sign-in details:</strong> a username, a password (stored only as a secure hash)
+          and an authenticator-app secret for two-factor sign-in.</li>
+      </ul>
+      <p>The app does not collect bank usernames or passwords; those are entered on Plaid's or the
+        bank's own pages.</p>
+    </section>
+
+    <section>
+      <h2>How the data is used</h2>
+      <p>Only to show the household its own finances: spending and budgets, investment holdings and
+        performance, and financial planning. The data is <strong>not sold, rented, shared with
+        third parties, or used for advertising, marketing or profiling</strong>.</p>
+    </section>
+
+    <section>
+      <h2>Who else is involved</h2>
+      <ul>
+        <li><strong>Plaid</strong> connects the app to financial institutions. Plaid's handling of
+          data is described in the <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid
+          End User Privacy Policy</a>.</li>
+        <li><strong>Hosting:</strong> the app runs on a cloud server rented by the operator
+          (Oracle Cloud); the provider stores the server's encrypted disk
+          but does not use the data.</li>
+        <li><strong>Exchange rates</strong> are fetched from the Bank of Canada and Frankfurter. Only
+          date ranges are sent to them, never personal or account data.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How the data is protected</h2>
+      <ul>
+        <li>The app is not reachable from the public internet: only the household's own devices can
+          connect, over an encrypted private network, using HTTPS.</li>
+        <li>Signing in requires a password and a second factor.</li>
+        <li>Plaid access tokens are stored encrypted (AES-256-GCM).</li>
+        <li>The server's disk is encrypted with a key the operator manages, and backups are
+          encrypted.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Keeping and removing data</h2>
+      <ul>
+        <li>Data is kept for as long as the household uses the app.</li>
+        <li>A bank connection can be disconnected at any time in the app. Disconnecting removes the
+          connection at Plaid, which ends the app's access to that account; history already
+          collected stays in the app until the user asks for it to be removed.</li>
+        <li>Connections can also be reviewed and revoked through
+          <a href="https://my.plaid.com">Plaid Portal</a>.</li>
+        <li>To have data removed, contact the operator below.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Changes and contact</h2>
+      <p>If this policy changes, the effective date above is updated. Questions or requests:
+        gulati.anoop@gmail.com</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Finances</title>
+  <meta name="description" content="My Finances is a private personal-finance app for one household. It is not offered to the public.">
+  <style>
+:root {
+  --bg: #fbfaf8;
+  --text: #1f2328;
+  --muted: #5b636e;
+  --line: #e4e1dc;
+  --accent: #1d5fa8;
+  --fill-bg: #fff3c4;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171a;
+    --text: #e8e6e3;
+    --muted: #a3a9b1;
+    --line: #2d3136;
+    --accent: #7fb2ec;
+    --fill-bg: #4a3f12;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 3rem 1rem 4rem;
+}
+
+h1 { font-size: 2.2rem; line-height: 1.2; margin: 0.2rem 0 1rem; }
+h2 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+
+section {
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+ul { padding-left: 1.2rem; margin: 0; }
+li { margin-bottom: 0.5rem; }
+p { margin: 0 0 0.75rem; }
+
+a { color: var(--accent); }
+
+.eyebrow {
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.lead { font-size: 1.1rem; }
+.muted { color: var(--muted); }
+
+/* Placeholders to replace before publishing. */
+.fill { background: var(--fill-bg); padding: 0 0.2em; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Private personal-finance app</p>
+      <h1>My Finances</h1>
+      <p class="lead">My Finances is a personal-finance app that I built and run for my own household.
+        It brings our bank, credit card and investment accounts together in one place, so we can
+        track spending, keep to a budget, follow our investments and plan for the future.</p>
+    </header>
+
+    <section>
+      <h2>Who uses it</h2>
+      <p>Only the members of my household. The app is <strong>not offered to the public</strong>:
+        there is no sign-up, no subscription, no advertising and no customers. It is run by an
+        individual (Anoop Gulati), not a company.</p>
+    </section>
+
+    <section>
+      <h2>What it does with bank data</h2>
+      <ul>
+        <li>It connects to our own accounts through <a href="https://plaid.com">Plaid</a>, with
+          <strong>read-only</strong> access: transactions, balances and investment holdings. It
+          cannot move money or make payments.</li>
+        <li>It shows the data back to us as spending reports, budgets, investment performance and a
+          financial plan.</li>
+        <li>The data is never sold, shared, or used for advertising or marketing.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How the data is protected</h2>
+      <ul>
+        <li>The app runs on a private server that we control. It is <strong>not reachable from the
+          public internet</strong>; only our own devices can connect, over an encrypted private
+          network, using HTTPS.</li>
+        <li>Signing in requires a password and a second factor (an authenticator app).</li>
+        <li>The tokens Plaid issues for our accounts are stored encrypted (AES-256-GCM).</li>
+        <li>The server's disk is encrypted with a key we manage, and nightly backups are
+          encrypted.</li>
+        <li>A bank connection can be disconnected at any time. Disconnecting removes it at Plaid,
+          which ends the app's access to that account.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>More</h2>
+      <p><a href="privacy.html">Privacy policy</a></p>
+      <p>Contact: gulati.anoop@gmail.com
+    </section>
+  </main>
+</body>
+</html>
